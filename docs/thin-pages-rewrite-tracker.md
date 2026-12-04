@@ -2,6 +2,8 @@
 
 These 83 city-and-service pages were moved to clean URLs. Their body copy was not rewritten. Check a box when that page gets its own copy.
 
+Style rules for future rewrites: no street address, never mention background checks, write "take trash out", and never mention moving furniture.
+
 Priority is recurring home, then recurring office, post-renovation, move-in, move-out, Airbnb turnovers, then the remaining deep-clean and janitorial pages. Within each service, Dunwoody, Sandy Springs, Brookhaven, Chamblee, and Atlanta come first, then Doraville, Roswell, Johns Creek, Alpharetta, Cumming, and Peachtree Corners.
 
 ## Recurring home cleaning
