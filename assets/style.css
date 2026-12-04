@@ -1865,3 +1865,68 @@ footer p {
     padding: 12px 12px 14px;
   }
 }
+
+
+.business-nap {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  text-align: left;
+  max-width: 280px;
+}
+
+.business-nap a,
+.footer-areas a,
+.about-text p a:not(.btn),
+.faq-item a:not(.btn),
+.contact-address a {
+  color: var(--brand);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.about-text .btn {
+  font-size: 1.05rem;
+  margin: 4px 8px 4px 0;
+}
+
+.footer-areas {
+  text-align: left;
+  max-width: 280px;
+}
+
+.footer-areas h4 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+  color: var(--brand);
+}
+
+.footer-areas ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.area-chips a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(22, 75, 143, 0.12);
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-address {
+  margin-top: 18px;
+  line-height: 1.6;
+  font-size: 1.08rem;
+}
