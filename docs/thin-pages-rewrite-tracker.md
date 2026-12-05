@@ -8,10 +8,10 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 
 ## Recurring home cleaning
 
-- [ ] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-doraville.html
-- [ ] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-roswell.html
-- [ ] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-johns-creek.html
-- [ ] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-alpharetta.html
+- [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-doraville.html
+- [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-roswell.html
+- [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-johns-creek.html
+- [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-alpharetta.html
 - [ ] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-cumming.html
 - [ ] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-peachtree-corners.html
 
