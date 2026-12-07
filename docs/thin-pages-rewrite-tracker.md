@@ -12,13 +12,13 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 - [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-roswell.html
 - [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-johns-creek.html
 - [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-alpharetta.html
-- [ ] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-cumming.html
-- [ ] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-peachtree-corners.html
+- [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-cumming.html
+- [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-peachtree-corners.html
 
 ## Recurring office cleaning
 
-- [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-dunwoody.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-sandy-springs.html
+- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-dunwoody.html
+- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-sandy-springs.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-brookhaven.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-chamblee.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-atlanta.html
