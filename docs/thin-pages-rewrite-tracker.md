@@ -19,10 +19,10 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 
 - [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-dunwoody.html
 - [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-sandy-springs.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-brookhaven.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-chamblee.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-atlanta.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-doraville.html
+- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-brookhaven.html
+- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-chamblee.html
+- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-atlanta.html
+- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-doraville.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-roswell.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-johns-creek.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-alpharetta.html
