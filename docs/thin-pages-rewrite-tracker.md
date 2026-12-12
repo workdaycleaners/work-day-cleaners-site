@@ -23,10 +23,10 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 - [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-chamblee.html
 - [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-atlanta.html
 - [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-doraville.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-roswell.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-johns-creek.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-alpharetta.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-cumming.html
+- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-roswell.html
+- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-johns-creek.html
+- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-alpharetta.html
+- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-cumming.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-peachtree-corners.html
 
 ## Post-renovation and post-construction
