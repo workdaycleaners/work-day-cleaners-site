@@ -4,7 +4,9 @@ These 83 city-and-service pages were moved to clean URLs. Their body copy was no
 
 Style rules for future rewrites: no street address, never mention background checks, write "take trash out", and never mention moving furniture.
 
-Priority is recurring home, then recurring office, post-renovation, move-in, move-out, Airbnb turnovers, then the remaining deep-clean and janitorial pages. Within each service, Dunwoody, Sandy Springs, Brookhaven, Chamblee, and Atlanta come first, then Doraville, Roswell, Johns Creek, Alpharetta, Cumming, and Peachtree Corners.
+Priority is recurring home, then recurring office, post-renovation, move-in, move-out, Airbnb turnovers, then the remaining deep-clean and janitorial pages. Within each service, Dunwoody, Sandy Springs, Brookhaven, Chamblee, and Atlanta come first, then Doraville, Roswell, Johns Creek, Alpharetta, and Peachtree Corners.
+
+Kat, Dec 12, 2026: no pages past Alpharetta; skip Cumming.
 
 ## Recurring home cleaning
 
@@ -12,7 +14,7 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 - [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-roswell.html
 - [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-johns-creek.html
 - [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-alpharetta.html
-- [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-cumming.html
+- [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-cumming.html (skipped: outside service area, Kat Dec 12)
 - [x] https://workdaycleaners.com/service-areas/residential/recurring-cleaning-peachtree-corners.html
 
 ## Recurring office cleaning
@@ -26,7 +28,7 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 - [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-roswell.html
 - [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-johns-creek.html
 - [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-alpharetta.html
-- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-cumming.html
+- [~] https://workdaycleaners.com/service-areas/commercial/office-cleaning-cumming.html (skipped: outside service area, Kat Dec 12)
 - [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-peachtree-corners.html
 
 ## Post-renovation and post-construction
@@ -40,7 +42,7 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 - [ ] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-roswell.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-johns-creek.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-alpharetta.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-cumming.html
+- [~] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-cumming.html (skipped: outside service area, Kat Dec 12)
 - [ ] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-peachtree-corners.html
 
 ## Move-in cleaning
@@ -54,7 +56,7 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 - [ ] https://workdaycleaners.com/service-areas/residential/move-in-clean-roswell.html
 - [ ] https://workdaycleaners.com/service-areas/residential/move-in-clean-johns-creek.html
 - [ ] https://workdaycleaners.com/service-areas/residential/move-in-clean-alpharetta.html
-- [ ] https://workdaycleaners.com/service-areas/residential/move-in-clean-cumming.html
+- [~] https://workdaycleaners.com/service-areas/residential/move-in-clean-cumming.html (skipped: outside service area, Kat Dec 12)
 - [ ] https://workdaycleaners.com/service-areas/residential/move-in-clean-peachtree-corners.html
 
 ## Move-out cleaning
@@ -68,7 +70,7 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 - [ ] https://workdaycleaners.com/service-areas/residential/move-out-clean-roswell.html
 - [ ] https://workdaycleaners.com/service-areas/residential/move-out-clean-johns-creek.html
 - [ ] https://workdaycleaners.com/service-areas/residential/move-out-clean-alpharetta.html
-- [ ] https://workdaycleaners.com/service-areas/residential/move-out-clean-cumming.html
+- [~] https://workdaycleaners.com/service-areas/residential/move-out-clean-cumming.html (skipped: outside service area, Kat Dec 12)
 - [ ] https://workdaycleaners.com/service-areas/residential/move-out-clean-peachtree-corners.html
 
 ## Airbnb and rental turnovers
@@ -82,7 +84,7 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 - [ ] https://workdaycleaners.com/service-areas/commercial/airbnb-reset-roswell.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/airbnb-reset-johns-creek.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/airbnb-reset-alpharetta.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/airbnb-reset-cumming.html
+- [~] https://workdaycleaners.com/service-areas/commercial/airbnb-reset-cumming.html (skipped: outside service area, Kat Dec 12)
 - [ ] https://workdaycleaners.com/service-areas/commercial/airbnb-reset-peachtree-corners.html
 
 ## Deep cleaning
@@ -96,7 +98,7 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 - [ ] https://workdaycleaners.com/service-areas/residential/deep-clean-roswell.html
 - [ ] https://workdaycleaners.com/service-areas/residential/deep-clean-johns-creek.html
 - [ ] https://workdaycleaners.com/service-areas/residential/deep-clean-alpharetta.html
-- [ ] https://workdaycleaners.com/service-areas/residential/deep-clean-cumming.html
+- [~] https://workdaycleaners.com/service-areas/residential/deep-clean-cumming.html (skipped: outside service area, Kat Dec 12)
 - [ ] https://workdaycleaners.com/service-areas/residential/deep-clean-peachtree-corners.html
 
 ## Janitorial services
@@ -110,5 +112,5 @@ Priority is recurring home, then recurring office, post-renovation, move-in, mov
 - [ ] https://workdaycleaners.com/service-areas/commercial/janitorial-services-roswell.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/janitorial-services-johns-creek.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/janitorial-services-alpharetta.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/janitorial-services-cumming.html
+- [~] https://workdaycleaners.com/service-areas/commercial/janitorial-services-cumming.html (skipped: outside service area, Kat Dec 12)
 - [ ] https://workdaycleaners.com/service-areas/commercial/janitorial-services-peachtree-corners.html
