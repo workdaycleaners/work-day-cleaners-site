@@ -29,13 +29,13 @@ Kat, Dec 12, 2026: no pages past Alpharetta; skip Cumming.
 - [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-johns-creek.html
 - [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-alpharetta.html
 - [~] https://workdaycleaners.com/service-areas/commercial/office-cleaning-cumming.html (skipped: outside service area, Kat Dec 12)
-- [ ] https://workdaycleaners.com/service-areas/commercial/office-cleaning-peachtree-corners.html
+- [x] https://workdaycleaners.com/service-areas/commercial/office-cleaning-peachtree-corners.html
 
 ## Post-renovation and post-construction
 
-- [ ] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-dunwoody.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-sandy-springs.html
-- [ ] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-brookhaven.html
+- [x] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-dunwoody.html
+- [x] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-sandy-springs.html
+- [x] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-brookhaven.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-chamblee.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-atlanta.html
 - [ ] https://workdaycleaners.com/service-areas/commercial/post-construction-clean-doraville.html
