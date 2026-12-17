@@ -1951,6 +1951,14 @@ footer p {
   margin-top: 32px;
 }
 
+.internal-link-block .section-heading h2 {
+  text-wrap: balance;
+}
+
+.internal-link-block .service-areas-line {
+  display: inline;
+}
+
 .internal-link-block .city-link-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2010,6 +2018,11 @@ footer p {
 }
 
 @media (max-width: 600px) {
+  .internal-link-block .service-areas-line {
+    display: block;
+    white-space: nowrap;
+  }
+
   .internal-link-block .city-link-grid,
   .internal-link-block .service-links:not(.city-link-grid) {
     display: flex;
