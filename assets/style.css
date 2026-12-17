@@ -1930,3 +1930,23 @@ footer p {
   line-height: 1.6;
   font-size: 1.08rem;
 }
+
+.internal-link-block {
+  max-width: 100%;
+}
+
+.internal-link-block .service-links {
+  justify-content: center;
+  max-width: 100%;
+}
+
+.internal-link-block .service-links a {
+  max-width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.internal-link-block .service-links + .section-heading {
+  margin-top: 32px;
+}
