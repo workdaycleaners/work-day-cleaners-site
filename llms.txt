@@ -42,6 +42,7 @@ Work Day Cleaners provides residential and commercial cleaning services in and a
 - About: https://workdaycleaners.com/about.html
 - Contact: https://workdaycleaners.com/contact-us.html
 - FAQ: https://workdaycleaners.com/faq.html
+- Reviews: https://workdaycleaners.com/reviews.html
 - Privacy Policy: https://workdaycleaners.com/privacy-policy.html
 - Commercial Services Hub: https://workdaycleaners.com/commercial/index.html
 - Residential Services Hub: https://workdaycleaners.com/residential/index.html
