@@ -1758,6 +1758,7 @@ footer p {
 }
 
 .reviews-trust {
+  justify-content: flex-start;
   margin: 20px 0 0;
 }
 
