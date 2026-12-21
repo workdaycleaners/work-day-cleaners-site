@@ -1629,6 +1629,10 @@ footer p {
     min-height: 38px;
   }
 
+  .hero-rating span {
+    justify-content: center;
+  }
+
   .site-header {
     min-height: 0;
   }
@@ -1747,6 +1751,17 @@ footer p {
   color: var(--brand);
 }
 
+.page-trust,
+.reviews-trust {
+  justify-content: center;
+  margin: 8px 0 28px;
+}
+
+.reviews-trust {
+  justify-content: flex-start;
+  margin: 20px 0 0;
+}
+
 /* ── FAQ section ── */
 
 .faq-section {
@@ -1794,6 +1809,7 @@ footer p {
 
 .hero-rating {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
   margin-top: 16px;
@@ -1801,6 +1817,19 @@ footer p {
   font-weight: 600;
   color: var(--muted);
   justify-content: center;
+}
+
+.hero-rating span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--brand);
+  background: rgba(22, 75, 143, 0.07);
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(22, 75, 143, 0.15);
 }
 
 .hero-rating-stars {
